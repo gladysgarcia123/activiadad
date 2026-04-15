@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<p>Bienvenido al evento más importante de tecnología.</p>
+
+<a href="{{ url_for('registro') }}">Inscribirse</a>
+
+<h2>Participantes:</h2>
+<ul>
+    {% for persona in inscritos %}
+        <li>{{ persona.nombre }} - {{ persona.correo }}</li>
+    {% endfor %}
+</ul>
+{% endblock %}
